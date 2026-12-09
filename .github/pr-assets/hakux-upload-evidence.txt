@@ -1,0 +1,10 @@
+# Retroid Pocket Nova — empty-RomM to published hakuX save
+# User confirmed the local NHL 07 save was made and sync completed.
+
+21:25:02 RomM sync NHL 07 (USA).iso: 0 up, 0 down (0 local, 0 remote)
+21:25:04 emulator=xbox.com.rfandango.haku_x.debug source=per-game override
+21:25:52 Post-game save sync queued for NHL 07 (USA).iso (romm)
+21:25:55 RomM hakuX upload DEFAULTQ: requested slot=hakuX:3187A102685F, response slot=hakuX:3187A102685F
+21:25:55 RomM hakuX upload saveimage.xbx: requested slot=hakuX:3187A102685F, response slot=hakuX:3187A102685F
+21:25:56 RomM hakuX upload SaveMeta.xbx: requested slot=hakuX:3187A102685F, response slot=hakuX:3187A102685F
+21:25:58 RomM sync NHL 07 (USA).iso: 6 up, 0 down (6 local, 0 remote)
