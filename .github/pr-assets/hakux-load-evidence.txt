@@ -1,0 +1,17 @@
+# Retroid Pocket Nova — real-device evidence
+# User-confirmed at 20:53 local time: DYN NHL DEFAULTE loaded successfully.
+
+[pre-launch restore]
+20:44:39 RomM sync NHL 07 (USA).iso: 0 up, 3 down (6 local, 6 remote)
+20:44:40 emulator=xbox.com.rfandango.haku_x.debug source=per-game override
+
+[hakuX reads the restored UDATA slot]
+20:53:17 open \Device\Harddisk0\partition1\UDATA\454100a5\3187A1026853\SaveMeta.xbx
+20:53:17 open \Device\Harddisk0\partition1\UDATA\454100a5\3187A1026853\SaveMeta.xbx
+20:53:24 open \Device\Harddisk0\partition1\UDATA\454100a5\3187A1026853\SaveMeta.xbx
+20:53:26 open \Device\Harddisk0\partition1\UDATA\454100a5\3187A1026853\DEFAULTE
+
+[post-close synchronization from the preceding launch]
+20:46:37 Post-game save sync queued for NHL 07 (USA).iso (romm)
+20:46:41 RomM sync NHL 07 (USA).iso: 3 up, 0 down (6 local, 6 remote)
+20:46:46 RomM sync NHL 07 (USA).iso: 0 up, 0 down (6 local, 6 remote)
